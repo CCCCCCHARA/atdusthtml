@@ -11,6 +11,9 @@ pnpm-debug.log*
 
 auto-imports.d.ts
 components.d.ts
+<<<<<<< HEAD
 
 # 本地调试用测试页（不入库）
 .harness/
+=======
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
